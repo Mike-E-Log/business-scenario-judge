@@ -74,7 +74,7 @@ flowchart TD
 
 - **Hand-checking is costly.** One published estimate: about $8 for each AI answer an expert grades ([Eugene Yan's survey of LLM evaluators](https://eugeneyan.com/writing/llm-evaluators/), citing the Shepherd paper).
 - **So companies ask a second AI to do the grading.** That opens a new question: is the AI grader any good?
-- **The standard first step is to measure the grader against a human.** That measurement is this whole repo. [OpenAI's guidance](https://developers.openai.com/api/docs/guides/evaluation-best-practices) says to "validate agreement against your human labels before optimizing for cost or latency". The MT-Bench study ([Zheng et al. 2023](https://arxiv.org/abs/2306.05685)) found strong AI judges reach over 80% agreement with human preferences. That is the level humans reach with each other. No cost saving is claimed here.
+- **The standard first step is to measure the grader against a human.** That measurement is this whole repo. [OpenAI's guidance](https://developers.openai.com/api/docs/guides/evaluation-best-practices) says to "validate agreement against your human labels before optimizing for cost or latency". The MT-Bench study ([Zheng et al. 2023](https://arxiv.org/abs/2306.05685)) made this kind of measurement famous, but its headline agreement numbers are raw scores from 2023-era judges, so this repo does not borrow them and measures its own instead. No cost saving is claimed here.
 
 <p align="right">(<a href="#contents">↑ back to top</a>)</p>
 
