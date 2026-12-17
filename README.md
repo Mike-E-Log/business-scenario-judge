@@ -2,7 +2,7 @@
 
 ## Can you trust an AI to grade another AI? This repo checks.
 
-- **What this is:** one person graded 60 real service chats blind, in a labeling tool built for the job. The chats come from a public research corpus. Two AI judges were then scored against those rulings on 15 chats kept aside as the test. One judge was calibrated: it saw the person's example rulings first. The other was uncalibrated: it saw none.
+- **What this is:** one person graded 60 customer-service chats blind, in a labeling tool built for the job. The chats come from a public research corpus, where people play the customer and the agent. Two AI judges were then scored against those rulings on 15 chats kept aside as the test. One judge was calibrated: it saw the person's example rulings first. The other was uncalibrated: it saw none.
 - **The idea:** an AI judge is only a trustworthy stand-in for a human after you measure how well it matches that human.
 - **The unflattering result ships anyway:** a do-nothing judge that always gives the same answer matched the human as often as the calibrated one. Both land on 53%, and 15 test chats cannot tell the judges apart. That finding paid for the lessons: [What this taught](#what-this-taught).
 
@@ -12,8 +12,6 @@
 [![Reproduce](https://img.shields.io/badge/reproduce-no%20AI%20account%20needed-2ea44f)](#running-it-yourself)
 
 <p align="center">
-  <sub>Built by <a href="https://github.com/Mike-E-Log"><b>Mike Ilog</b></a> · AI Engineer · LLM &amp; agent evaluation &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mikeilog/">LinkedIn</a></sub>
-  <br>
   <sub>Built with AI assistance (Claude); the 60 blind rulings, their reason tags, and the 2 to 4 day blind retest are entirely my own.</sub>
 </p>
 
